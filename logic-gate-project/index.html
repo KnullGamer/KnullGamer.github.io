@@ -1,117 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport"
-      	content="width=device-width, initial-scale=1.0">
-	<title>Logic Gate Simulator</title>
-	<link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Logic Gate Simulator
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
 </head>
+
 <body>
-	<header>
-    	<h1>Logic Gate Simulator</h1>
-    	<button id="themeToggle">
-        	Dark Mode
-    	</button>
-	</header>
-	<section class="card">
-    	<h2>Equation Builder</h2>
-    	<div class="reference">
-        	<h3>Variables</h3>
-        	<p>
-            	p, q, r
-        	</p>
-        	<h3>Operators</h3>
-        	<ul>
-            	<li>^ = AND</li>
-            	<li>v = OR</li>
-            	<li>x = XOR</li>
-        	</ul>
-        	<h3>Logic Rule</h3>
-        	<p>
-            	Value ≤ 0 = False (F)
-            	<br>
-            	Value > 0 = True (T)
-        	</p>
-        	<h3>Examples</h3>
-        	<p>
-            	p ^ q
-            	<br>
-            	p v q
-            	<br>
-            	p x q
-            	<br>
-            	(p ^ q) v r
-            	<br>
-            	(p x q) ^ r
-            	<br>
-            	(p ^ q) v (q x r)
-        	</p>
-    	</div>
-    	<input
-        	id="equation"
-        	type="text"
-        	placeholder="Example: (p ^ q) v r"
-    	>
-    	<div class="buttons">
-        	<button onclick="insertText('p')">
-            	p
-        	</button>
-        	<button onclick="insertText('q')">
-            	q
-        	</button>
-        	<button onclick="insertText('r')">
-            	r
-        	</button>
-        	<button onclick="insertText('^')">
-            	AND
-        	</button>
-        	<button onclick="insertText('v')">
-            	OR
-        	</button>
-        	<button onclick="insertText('x')">
-            	XOR
-        	</button>
-        	<button onclick="insertText('(')">
-            	(
-        	</button>
-        	<button onclick="insertText(')')">
-            	)
-        	</button>
-    	</div>
-    	<button onclick="generateTruthTable()">
-        	Generate Truth Table
-    	</button>
-    	<button onclick="exportCSV()">
-        	Export CSV
-    	</button>
-    	<div id="truthTable"></div>
-	</section>
-	<section class="card">
-    	<h2>Gate Tester</h2>
-    	<select id="gate">
-        	<option>AND</option>
-        	<option>OR</option>
-        	<option>XOR</option>
-        	<option>NAND</option>
-        	<option>NOR</option>
-        	<option>XNOR</option>
-    	</select>
-    	<input
-        	id="pValue"
-        	type="number"
-        	placeholder="P Value"
-    	>
-    	<input
-        	id="qValue"
-        	type="number"
-        	placeholder="Q Value"
-    	>
-    	<button onclick="testGate()">
-        	Test Gate
-    	</button>
-    	<div id="gateResult"></div>
-	</section>
-	<script src="logic-gates.js"></script>
+
+<header>
+
+<h1>
+Logic Gate Simulator
+</h1>
+
+<button id="themeToggle">
+Toggle Dark Mode
+</button>
+
+</header>
+
+<section class="card">
+
+<h2>
+Equation Builder
+</h2>
+
+<div class="reference">
+
+<h3>Variables</h3>
+
+<p>
+p, q, r
+</p>
+
+<h3>Operators</h3>
+
+<ul>
+
+<li>^ = AND</li>
+
+<li>v = OR</li>
+
+<li>x = XOR</li>
+
+<li>~ = NOT</li>
+
+</ul>
+
+<p>
+
+Value ≤ 0 = False (F)
+
+<br>
+
+Value > 0 = True (T)
+
+</p>
+
+</div>
+
+<input
+id="equation"
+type="text"
+placeholder="Example: (p ^ q) v ~r"
+>
+
+<div class="buttons">
+
+<button onclick="insertText('p')">
+p
+</button>
+
+<button onclick="insertText('q')">
+q
+</button>
+
+<button onclick="insertText('r')">
+r
+</button>
+
+<button onclick="insertText('^')">
+AND
+</button>
+
+<button onclick="insertText('v')">
+OR
+</button>
+
+<button onclick="insertText('x')">
+XOR
+</button>
+
+<button onclick="insertText('~')">
+NOT
+</button>
+
+<button onclick="insertText('(')">
+(
+</button>
+
+<button onclick="insertText(')')">
+)
+</button>
+
+</div>
+
+<button onclick="generateTruthTable()">
+Generate Truth Table
+</button>
+
+<button onclick="exportCSV()">
+Export CSV
+</button>
+
+<div id="truthTable"></div>
+
+</section>
+
+<section class="card">
+
+<h2>
+Gate Tester
+</h2>
+
+<select id="gate">
+
+<option>AND</option>
+<option>OR</option>
+<option>XOR</option>
+<option>NAND</option>
+<option>NOR</option>
+<option>XNOR</option>
+
+</select>
+
+<input
+id="pValue"
+type="number"
+placeholder="P Value"
+>
+
+<input
+id="qValue"
+type="number"
+placeholder="Q Value"
+>
+
+<button onclick="testGate()">
+Test Gate
+</button>
+
+<div id="gateResult"></div>
+
+</section>
+
+<script src="logic-gates.js"></script>
+
 </body>
 </html>
