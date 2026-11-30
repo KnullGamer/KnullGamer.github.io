@@ -82,7 +82,7 @@ body {
   background-attachment: fixed;
 
   /* 6. Fallback color if the image fails to load */
-  background-color: #222222;
+  background-color: black;
 }
 .c{
 	
