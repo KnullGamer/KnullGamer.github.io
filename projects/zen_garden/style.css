@@ -84,4 +84,15 @@ body {
   /* 6. Fallback color if the image fails to load */
   background-color: #222222;
 }
-
+.c{
+	
+        display:grid;
+        grid-template-columns:repeat(6, 1fr);
+        gap: 2rem;
+        width:70vw;
+        margin:0 auto;
+        padding:0;
+        text-align:center;
+        list-style: none;
+	background-color: #f2f2f2;
+}
