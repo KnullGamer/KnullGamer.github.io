@@ -17,17 +17,17 @@ header{
     margin-left: 0px;
     padding: 100px;
     text-align: left;
-    background-color:rgb(245, 242, 232);
+    background-color:black;
     color:white;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 body{
-    background-color:rgb(245, 242, 232);
+    background-color:black;
     color:white;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 footer{
-    background-color:rgb(245, 242, 232);
+    background-color:black;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 ul{
