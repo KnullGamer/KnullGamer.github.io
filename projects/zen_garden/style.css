@@ -94,5 +94,22 @@ body {
         padding:0;
         text-align:center;
         list-style: none;
-	background-color: #f2f2f2;
+	background-color: none;
+}
+.card-list{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    width:70vw;
+    margin:0 auto;
+    text-align:left;
+    align:left;
+    list-style: none;
+    background-color: none;
+    margin-left: 25px;
+}
+#social{/*instagram image*/
+    width:30vw;
+    height:30vw;
+    align:center;
 }
