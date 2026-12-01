@@ -15,7 +15,8 @@ header{
     border: 5px black solid;
     margin: 20px;
     margin-left: 0px;
-    padding: 100px;
+    padding: 10px;
+    background-color: black;
     text-align: left;
     color:red;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
