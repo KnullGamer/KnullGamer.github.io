@@ -18,12 +18,12 @@ header{
     padding: 100px;
     text-align: left;
     background-color:black;
-    color:white;
+    color:red;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 body{
     background-color:black;
-    color:white;
+    color:red;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 footer{
@@ -37,7 +37,7 @@ ul{
     padding:0;
     margin:0;
     justify-content:space-evenly;
-    color: white;
+    color: red;
 }
 a{
     background-color: Navy;
@@ -61,7 +61,7 @@ nav a { text-decoration: none; color: inherit; }
     display: block;
 }
 .logo{
-    background-color: LemonChiffon;
+    background-color: black;
     padding: 10px;
     border: 1px Navy;
 }
