@@ -99,8 +99,6 @@ body {
     display:grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
-    max-width:50vw;
-    height:50vw;
     margin:50px auto;
     text-align:left;
     align:left;
