@@ -99,8 +99,9 @@ body {
     display:grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
-    width:70vw;
-    margin:0 auto;
+    max-width:50vw;
+    height:50vw;
+    margin:50px auto;
     text-align:left;
     align:left;
     list-style: none;
@@ -111,4 +112,8 @@ body {
     width:30vw;
     height:30vw;
     align:center;
+}
+.hero-image{
+    width:75vw;
+    height:50vw;
 }
