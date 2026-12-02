@@ -10,6 +10,7 @@ table, tr, th, td{
     border-collapse: collapse;
     border-radius: 10px;
     background-color: LemonChiffon;
+    display: block;
 }
 header{
     border: 5px black solid;
@@ -19,15 +20,18 @@ header{
     text-align: left;
     color:red;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+    display: block;
 }
 body{
     background-color:black;
     color:red;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+    display: block;
 }
 footer{
     background-color:black;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+    display: block;
 }
 ul{
     display:flex ;
