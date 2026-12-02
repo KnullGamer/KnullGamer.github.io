@@ -13,7 +13,6 @@ table, tr, th, td{
 }
 header{
     border: 5px black solid;
-    margin: 20px;
     margin-left: 0px;
     padding: 10px;
     background-color: black;
@@ -47,7 +46,7 @@ a{
     text-decoration:none;
 }
 a:hover{
-    color: black;
+    color: Cyan;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 nav { display: flex; gap: 1rem; }
@@ -117,4 +116,12 @@ body {
 }
 p{
     font-weight: bold;
+}
+#disclaimer{
+    background-color: black
+}
+#skip-link{
+    background-color: black;
+    display: block;
+    color: red;
 }
