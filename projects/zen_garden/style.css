@@ -111,14 +111,24 @@ tr, th, td {
   background-color: transparent;
 }
 
+.c li a .c li img{
+    width: 75%;
+}
+
 .card-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
-  margin: 50px auto 50px 25px;
-  text-align: left;
-  list-style: none;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
   background-color: transparent;
+  width: 90vw;
+}
+.card img{
+    width: 70%;
+    aspect-ratio:4/3;
+    object-fit:cover;
 }
 
 /* Images & Misc */
@@ -130,8 +140,7 @@ tr, th, td {
 }
 
 .hero-image {
-  width: 75vw;
-  height: 50vw;
+  width: 98.5vw;
 }
 
 p {
@@ -146,4 +155,25 @@ p {
   background-color: black;
   display: block;
   color: red;
+}
+@media(max-width:890px){
+.c{
+        grid-template-columns:repeat(3, 1fr);
+ margin-left:25px;
+}
+
+.c1 li{
+	padding-right:2px;
+}
+
+}
+
+@media(max-width:700px){
+
+.card-list{
+ grid-template-columns:repeat(2, 1fr);
+}
+.hero-image{
+	width:95vw;
+}
 }
