@@ -177,3 +177,56 @@ p {
 	width:95vw;
 }
 }
+
+/*Animations*/
+.grasshopper {
+    position: absolute;
+    width: 50px;
+    height: 22px;
+    background: #32cd32; /* Green body */
+    border-radius: 50% 40% 40% 50%;
+    animation: hop 5s linear infinite;
+}
+
+.grasshopper::before {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #32cd32; /* Green head */
+    border-radius: 50%;
+    right: -8px;
+    top: 2px;
+}
+
+.grasshopper::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 4px;
+    background: #228b22; /* Darker green leg */
+    left: -8px;
+    bottom: 3px;
+    transform: rotate(-45deg);
+    transform-origin: right center;
+}
+
+@keyframes hop {
+    0% {
+        left: -60px;
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-80px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        transform: translateY(-100px);
+    }
+    100% {
+        left: 100vw;
+        transform: translateY(0);
+    }
+}
