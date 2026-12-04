@@ -1,131 +1,155 @@
 /*
   ITD110 Zen Garden Project
   Your name: Elijah Mani
-  Your design concept (one sentence):Make a retro website to recreate the GHC website.
-
+  Your design concept (one sentence):Making a website that looks like windows terminal while representing the GHC GrassHoppers.
   All of your CSS goes in this file.
 */
-table, tr, th, td{
-    border: 1px blue solid;
-    border-collapse: collapse;
-    border-radius: 10px;
-    background-color: LemonChiffon;
-    display: block;
+/* Universal Reset (placed at the top so it doesn't override styles below it) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-header{
-    border: 5px black solid;
-    margin-left: 0px;
-    padding: 10px;
-    background-color: black;
-    text-align: left;
-    color:red;
-    font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
-    display: block;
+
+body {
+  background-color: black;
+  background-image: url("images/grasshopper.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: red;
+  font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+  display: block;
 }
-body{
-    background-color:black;
-    color:red;
-    font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
-    display: block;
+
+header {
+  border: 5px solid black;
+  margin-left: 0;
+  padding: 10px;
+  background-color: black;
+  text-align: left;
+  color: red;
+  font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+  display: block;
 }
-footer{
-    background-color:black;
-    font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
-    display: block;
+
+footer {
+  background-color: black;
+  font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+  display: block;
 }
-ul{
-    display:flex ;
-    flex-direction:row;
-    list-style: none;
-    padding:0;
-    margin:0;
-    justify-content:space-evenly;
-    color: red;
+
+/* Navigation & Lists */
+nav {
+  display: flex;
+  gap: 1rem;
 }
-a{
-    background-color: Navy;
-    color: White;
-    padding:1px;
-    border:2px black solid;
-    text-decoration:none;
+
+nav a {
+  text-decoration: none;
+  color: inherit;
 }
-a:hover{
-    color: Cyan;
+
+ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: space-evenly;
+  color: red;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-nav { display: flex; gap: 1rem; }
-nav a { text-decoration: none; color: inherit; }
+
+a {
+  background-color: Navy;
+  color: White;
+  padding: 1px;
+  border: 2px solid black;
+  text-decoration: none;
+}
+
+a:hover {
+  color: Cyan;
+}
+
 .submenu {
-    display: none;
+  display: none;
 }
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-    display: block;
+  display: block;
 }
-.logo{
-    background-color: black;
-    padding: 10px;
-    border: 1px Navy;
+
+.logo {
+  background-color: black;
+  padding: 10px;
+  border: 1px solid Navy;
 }
-body {
-  /* 1. Path to your image file */
-  background-image: url("images/grasshopper.png");
 
-  /* 2. Prevent the image from repeating/tiling */
-  background-repeat: no-repeat;
+/* Tables */
+table {
+  border: 1px solid blue;
+  border-collapse: separate; 
+  border-spacing: 0;
+  border-radius: 10px;
+  background-color: LemonChiffon;
+  overflow: hidden;
+}
 
-  /* 3. Scale the image to fill the entire container */
-  background-size: cover;
+tr, th, td {
+  border: 1px solid blue;
+  background-color: LemonChiffon;
+  padding: 8px;
+}
 
-  /* 4. Center the image horizontally and vertically */
-  background-position: center;
+/* Grid & Layout Containers */
+.c {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2rem;
+  width: 70vw;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  list-style: none;
+  background-color: transparent;
+}
 
-  /* 5. Optional: Keep the image fixed in place while scrolling */
-  background-attachment: fixed;
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 50px auto 50px 25px;
+  text-align: left;
+  list-style: none;
+  background-color: transparent;
+}
 
-  /* 6. Fallback color if the image fails to load */
+/* Images & Misc */
+#social {
+  width: 30vw;
+  height: 30vw;
+  display: block;
+  margin: 0 auto;
+}
+
+.hero-image {
+  width: 75vw;
+  height: 50vw;
+}
+
+p {
+  font-weight: bold;
+}
+
+#disclaimer {
   background-color: black;
 }
-.c{	
-    display:grid;
-    grid-template-columns:repeat(6, 1fr);
-    gap: 2rem;
-    width:70vw;
-    margin:0 auto;
-    padding:0;
-    text-align:center;
-    list-style: none;
-    background-color: none;
-}
-.card-list{
-    display:grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
-    margin:50px auto;
-    text-align:left;
-    align:left;
-    list-style: none;
-    background-color: none;
-    margin-left: 25px;
-}
-#social{/*instagram image*/
-    width:30vw;
-    height:30vw;
-    align:center;
-}
-.hero-image{
-    width:75vw;
-    height:50vw;
-}
-p{
-    font-weight: bold;
-}
-#disclaimer{
-    background-color: black
-}
-#skip-link{
-    background-color: black;
-    display: block;
-    color: red;
+
+#skip-link {
+  background-color: black;
+  display: block;
+  color: red;
 }
