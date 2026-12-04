@@ -1,23 +1,16 @@
-
-        table, tr, th, td{
-            border: 1px black solid;
-            border-collapse: collapse;
-            border-radius: 10px;
-        }
-        .orange{
-            background-color: orange;
-        }
-        header{
-            border: 5px black solid;
-            margin: 20px;
-            margin-left: 0px;
-            padding: 100px;
-            text-align: left;
-        }
-        header{
-background-color:rgb(245, 242, 232);
-color:black;
-font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+table, tr, th, td{
+    border: 1px black solid;
+    border-collapse: collapse;
+    border-radius: 10px;
+}
+header{
+    border: 5px black solid;
+    margin: 20px;
+    margin-left: 0px;
+    padding: 100px;
+    text-align: left;
+    color:black;
+    font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
 body{
 background-color:rgb(245, 242, 232);
@@ -28,47 +21,23 @@ footer{
 background-color:rgb(245, 242, 232);
 font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
 }
-        ul{
-         display:flex ;
-        flex-direction:row;
-        list-style: none;
-        padding:0;
-        margin:0;
-        justify-content:space-evenly;
-    }    
-        a{
-            background-color: LemonChiffon;
-            padding:10px;
-            border:2px black solid;
-            text-decoration:none;
-                
-    }
-    a:hover{
-        color: black;
-    }
+.ul{
+    display:flex ;
+    flex-direction:row;
+    list-style: none;
+    padding:0;
+    margin:0;
+    justify-content:space-evenly;
+}    
+a{
+    background-color: LemonChiffon;
+    padding:10px;
+    border:2px black solid;
+    text-decoration:none;            
+}
+a:hover{
+    color: black;
+}
         * { box-sizing: border-box; margin: 0; padding: 0; }
     nav { display: flex; gap: 1rem; }
-    nav a { text-decoration: none; color: inherit; }
-    .c1 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      padding: 1rem;
-    }
-    .c2 {
-      padding: 1rem;
-    }
-    .c3 {
-      padding: 2rem;
-    }
-    .c4 {
-      padding: 2rem;
-    }
-    .c5 {
-      padding: 0.5rem;
-    }
-    .list{
-        flex-direction:none;
-        list-style: vertical;
-        padding:0;
-        margin:0;
-    }    
+    nav a { text-decoration: none; color: inherit; }    
