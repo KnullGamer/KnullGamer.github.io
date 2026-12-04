@@ -183,50 +183,94 @@ p {
     position: absolute;
     width: 50px;
     height: 22px;
-    background: #32cd32; /* Green body */
+    background: #32cd32;
     border-radius: 50% 40% 40% 50%;
-    animation: hop 5s linear infinite;
+    animation: hop 3s ease-in-out infinite;
 }
+/* Creates the main grasshopper body and applies the jumping animation forever. */
 
 .grasshopper::before {
     content: "";
     position: absolute;
     width: 14px;
     height: 14px;
-    background: #32cd32; /* Green head */
+    background: #32cd32;
     border-radius: 50%;
     right: -8px;
     top: 2px;
+    box-shadow:
+        6px -12px 0 -6px #228b22,
+        10px -14px 0 -6px #228b22;
 }
+/* Creates the head and uses box-shadow to draw two simple antennae. */
 
 .grasshopper::after {
     content: "";
     position: absolute;
-    width: 20px;
+    width: 18px;
     height: 4px;
-    background: #228b22; /* Darker green leg */
-    left: -8px;
-    bottom: 3px;
+    background: #228b22;
+    left: -6px;
+    bottom: 4px;
     transform: rotate(-45deg);
-    transform-origin: right center;
 }
+/* Creates a hind leg using a rotated rectangle. */
 
 @keyframes hop {
     0% {
-        left: -60px;
+        left: 0;
         transform: translateY(0);
     }
+    /* Starts at the far left of the available movement area. */
+
+    12.5% {
+        left: calc((100vw - 64px) * 0.125);
+        transform: translateY(-40px);
+    }
+    /* First jump upward while moving right. */
+
     25% {
-        transform: translateY(-80px);
+        left: calc((100vw - 64px) * 0.25);
+        transform: translateY(0);
     }
+    /* Lands from the first jump. */
+
+    37.5% {
+        left: calc((100vw - 64px) * 0.375);
+        transform: translateY(-60px);
+    }
+    /* Second, higher jump. */
+
     50% {
+        left: calc((100vw - 64px) * 0.5);
         transform: translateY(0);
     }
+    /* Lands at the middle of the screen. */
+
+    62.5% {
+        left: calc((100vw - 64px) * 0.625);
+        transform: translateY(-40px);
+    }
+    /* Third jump. */
+
     75% {
-        transform: translateY(-100px);
-    }
-    100% {
-        left: 100vw;
+        left: calc((100vw - 64px) * 0.75);
         transform: translateY(0);
     }
+    /* Lands again. */
+
+    87.5% {
+        left: calc((100vw - 64px) * 0.875);
+        transform: translateY(-60px);
+    }
+    /* Final jump before reaching the right side. */
+
+    100% {
+        left: calc(100vw - 64px);
+        transform: translateY(0);
+    }
+    /* Ends at the furthest position visible on-screen.
+       The 64px value accounts for:
+       50px body + 8px head extension + 6px hind leg extension.
+       The animation then instantly restarts at 0% for a continuous loop. */
 }
