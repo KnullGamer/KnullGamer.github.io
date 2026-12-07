@@ -179,43 +179,25 @@ p {
 }
 
 /*Animations*/
+.foreground-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  pointer-events: none;
+  overflow: hidden;
+  }
+
 .grasshopper {
     position: absolute;
     width: 50px;
     height: 22px;
-    background: #32cd32;
+    background-color: #32cd32;
     border-radius: 50% 40% 40% 50%;
     animation: hop 3s ease-in-out infinite;
 }
-/* Creates the main grasshopper body and applies the jumping animation forever. */
-
-.grasshopper::before {
-    content: "";
-    position: absolute;
-    width: 14px;
-    height: 14px;
-    background: #32cd32;
-    border-radius: 50%;
-    right: -8px;
-    top: 2px;
-    box-shadow:
-        6px -12px 0 -6px #228b22,
-        10px -14px 0 -6px #228b22;
-}
-/* Creates the head and uses box-shadow to draw two simple antennae. */
-
-.grasshopper::after {
-    content: "";
-    position: absolute;
-    width: 18px;
-    height: 4px;
-    background: #228b22;
-    left: -6px;
-    bottom: 4px;
-    transform: rotate(-45deg);
-}
-/* Creates a hind leg using a rotated rectangle. */
-
 @keyframes hop {
     0% {
         left: 0;
