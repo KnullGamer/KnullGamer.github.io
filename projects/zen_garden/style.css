@@ -179,25 +179,6 @@ p {
 }
 
 /*Animations*/
-.foreground-layer {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: 9999;
-  pointer-events: none;
-  overflow: hidden;
-  }
-
-.grasshopper {
-    position: absolute;
-    width: 50px;
-    height: 22px;
-    background-color: #32cd32;
-    border-radius: 50% 40% 40% 50%;
-    animation: hop 3s ease-in-out infinite;
-}
 @keyframes hop {
     0% {
         left: 0;
@@ -255,4 +236,23 @@ p {
        The 64px value accounts for:
        50px body + 8px head extension + 6px hind leg extension.
        The animation then instantly restarts at 0% for a continuous loop. */
+}
+.foreground-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  pointer-events: none;
+  overflow: hidden;
+  }
+
+.grasshopper {
+    position: absolute;
+    width: 50px;
+    height: 22px;
+    background-color: #32cd32;
+    border-radius: 50% 40% 40% 50%;
+    animation: hop 3s ease-in-out infinite;
 }
