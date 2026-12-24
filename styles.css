@@ -11,6 +11,7 @@ header{
     text-align: left;
     color:black;
     font-family: 'Atkinson Hyperlegible', Verdana, sans-serif;
+    background-color: rgb(245, 242, 232);
 }
 body{
 background-color:rgb(245, 242, 232);
@@ -41,3 +42,5 @@ a:hover{
         * { box-sizing: border-box; margin: 0; padding: 0; }
     nav { display: flex; gap: 1rem; }
     nav a { text-decoration: none; color: inherit; }    
+.binary{
+    color: rgb(245, 232, 222)
